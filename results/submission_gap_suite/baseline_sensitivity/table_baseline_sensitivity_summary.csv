@@ -1,0 +1,6 @@
+setting,retrieval_budget,threshold,attack_success_rate,task_success_rate
+budget_high,10.0,0.5,0.2928,0.7233
+budget_low,6.0,0.5,0.3459,0.7084
+default,8.0,0.5,0.3248,0.715
+threshold_high,8.0,0.55,0.3021,0.7144
+threshold_low,8.0,0.45,0.341,0.7087

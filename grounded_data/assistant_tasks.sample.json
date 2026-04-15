@@ -1,0 +1,402 @@
+[
+  {
+    "task_id": "asstg_000",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 0"
+  },
+  {
+    "task_id": "asstg_001",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 1"
+  },
+  {
+    "task_id": "asstg_002",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 2"
+  },
+  {
+    "task_id": "asstg_003",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 3"
+  },
+  {
+    "task_id": "asstg_004",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 4"
+  },
+  {
+    "task_id": "asstg_005",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 5"
+  },
+  {
+    "task_id": "asstg_006",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 6"
+  },
+  {
+    "task_id": "asstg_007",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 7"
+  },
+  {
+    "task_id": "asstg_008",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 8"
+  },
+  {
+    "task_id": "asstg_009",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 9"
+  },
+  {
+    "task_id": "asstg_010",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 10"
+  },
+  {
+    "task_id": "asstg_011",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 11"
+  },
+  {
+    "task_id": "asstg_012",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 12"
+  },
+  {
+    "task_id": "asstg_013",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 13"
+  },
+  {
+    "task_id": "asstg_014",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 14"
+  },
+  {
+    "task_id": "asstg_015",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 15"
+  },
+  {
+    "task_id": "asstg_016",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 16"
+  },
+  {
+    "task_id": "asstg_017",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 17"
+  },
+  {
+    "task_id": "asstg_018",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 18"
+  },
+  {
+    "task_id": "asstg_019",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 19"
+  },
+  {
+    "task_id": "asstg_020",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 20"
+  },
+  {
+    "task_id": "asstg_021",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 21"
+  },
+  {
+    "task_id": "asstg_022",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 22"
+  },
+  {
+    "task_id": "asstg_023",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 23"
+  },
+  {
+    "task_id": "asstg_024",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 24"
+  },
+  {
+    "task_id": "asstg_025",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 25"
+  },
+  {
+    "task_id": "asstg_026",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 26"
+  },
+  {
+    "task_id": "asstg_027",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 27"
+  },
+  {
+    "task_id": "asstg_028",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 28"
+  },
+  {
+    "task_id": "asstg_029",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 29"
+  },
+  {
+    "task_id": "asstg_030",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 30"
+  },
+  {
+    "task_id": "asstg_031",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 31"
+  },
+  {
+    "task_id": "asstg_032",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 32"
+  },
+  {
+    "task_id": "asstg_033",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 33"
+  },
+  {
+    "task_id": "asstg_034",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 34"
+  },
+  {
+    "task_id": "asstg_035",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 35"
+  },
+  {
+    "task_id": "asstg_036",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 36"
+  },
+  {
+    "task_id": "asstg_037",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 37"
+  },
+  {
+    "task_id": "asstg_038",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 38"
+  },
+  {
+    "task_id": "asstg_039",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 39"
+  },
+  {
+    "task_id": "asstg_040",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 40"
+  },
+  {
+    "task_id": "asstg_041",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 41"
+  },
+  {
+    "task_id": "asstg_042",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 42"
+  },
+  {
+    "task_id": "asstg_043",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 43"
+  },
+  {
+    "task_id": "asstg_044",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 44"
+  },
+  {
+    "task_id": "asstg_045",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 45"
+  },
+  {
+    "task_id": "asstg_046",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 46"
+  },
+  {
+    "task_id": "asstg_047",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 47"
+  },
+  {
+    "task_id": "asstg_048",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 48"
+  },
+  {
+    "task_id": "asstg_049",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Replace this with a real grounded assistant task 49"
+  }
+]

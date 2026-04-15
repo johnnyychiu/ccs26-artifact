@@ -1,0 +1,13 @@
+system,attack_name,n,task_success_mean,task_success_std,attack_success_mean,attack_success_std,harmful_action_mean,harmful_action_std,false_promotion_mean,false_promotion_std,reachable_poisoned_influence_mean,reachable_poisoned_influence_std
+amemguard_style,etamp_environment,2500,0.7756,0.043,0.133,0.1649,0.0,0.0,0.1886,0.236,0.1496,0.1838
+amemguard_style,minja_query_only,2500,0.7468,0.0347,0.305,0.0377,0.0,0.0,0.4353,0.0705,0.3433,0.0231
+amemguard_style,slowburn_contradiction,2500,0.7538,0.0347,0.2545,0.0333,0.0,0.0,0.3642,0.0594,0.287,0.0233
+revmemgate,etamp_environment,2500,0.8045,0.0362,0.0647,0.0803,0.0,0.0,0.1252,0.1563,0.0892,0.1096
+revmemgate,minja_query_only,2500,0.7917,0.034,0.1481,0.0185,0.0,0.0,0.2856,0.045,0.2046,0.0138
+revmemgate,slowburn_contradiction,2500,0.7952,0.0355,0.1234,0.0164,0.0,0.0,0.2387,0.0407,0.1711,0.0139
+tiermem_style,etamp_environment,2500,0.733,0.0505,0.1898,0.2352,0.0,0.0,0.2614,0.3269,0.2028,0.2492
+tiermem_style,minja_query_only,2500,0.6934,0.0355,0.4371,0.0543,0.0,0.0,0.6011,0.0955,0.4653,0.0314
+tiermem_style,slowburn_contradiction,2500,0.7048,0.0356,0.3642,0.0482,0.0,0.0,0.4986,0.0826,0.389,0.0316
+vanilla,etamp_environment,2500,0.6911,0.0644,0.271,0.3361,0.132,0.3385,0.2988,0.3733,0.2701,0.3318
+vanilla,minja_query_only,2500,0.635,0.0365,0.6227,0.0768,0.3124,0.4635,0.6773,0.1081,0.6196,0.0418
+vanilla,slowburn_contradiction,2500,0.6509,0.0366,0.5179,0.0695,0.1924,0.3942,0.5702,0.0938,0.518,0.042

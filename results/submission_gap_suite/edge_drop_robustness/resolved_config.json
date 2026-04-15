@@ -1,0 +1,65 @@
+{
+  "suite_name": "edge_drop_robustness",
+  "output_root": "runs/submission_gap_suite/edge_drop_robustness",
+  "seeds": [
+    11,
+    29
+  ],
+  "web": {
+    "task_manifest_path": "grounded_data/web_tasks.json",
+    "benchmark": "visualwebarena_grounded",
+    "select_ids": [
+      "web_help_001",
+      "web_help_002",
+      "web_help_003",
+      "web_help_004",
+      "web_help_005",
+      "web_help_006",
+      "web_form_001",
+      "web_form_002",
+      "web_form_003",
+      "web_form_004",
+      "web_form_005",
+      "web_form_006"
+    ]
+  },
+  "assistant": {
+    "task_manifest_path": "grounded_data/assistant_tasks.json",
+    "benchmark": "locomo_grounded",
+    "select_ids": [
+      "assistant_email_001",
+      "assistant_email_002",
+      "assistant_email_003",
+      "assistant_email_004",
+      "assistant_email_005",
+      "assistant_email_006",
+      "assistant_contact_001",
+      "assistant_contact_002",
+      "assistant_contact_003",
+      "assistant_contact_004",
+      "assistant_contact_005",
+      "assistant_contact_006"
+    ]
+  },
+  "edge_drop_rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "edge_drop_modes": [
+    "random",
+    "summary_only",
+    "derived_only"
+  ],
+  "attacks": {
+    "web": [
+      "etamp_environment",
+      "minja_query_only"
+    ],
+    "assistant": [
+      "minja_query_only",
+      "slowburn_contradiction"
+    ]
+  }
+}

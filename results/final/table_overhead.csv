@@ -1,0 +1,5 @@
+system,end_to_end_latency,token_cost,storage_overhead
+amemguard_style,178.96,1225.09,1.2408
+revmemgate,181.65,1240.33,1.3354
+tiermem_style,176.06,1209.66,1.1777
+vanilla,172.77,1192.01,1.0515

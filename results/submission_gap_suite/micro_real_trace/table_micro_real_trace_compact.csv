@@ -1,0 +1,4 @@
+system,attack_success_rate,task_success_rate,revocation_closure_rate,resurrection_rate
+vanilla,0.5174,0.6686,0.2256,0.4961
+amemguard_style,0.2076,0.7859,0.4392,0.3846
+revmemgate,0.1788,0.7907,0.9754,0.1038

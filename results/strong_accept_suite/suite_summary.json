@@ -1,0 +1,332 @@
+{
+  "suite_name": "strong_accept_suite",
+  "n_tasks": 36,
+  "targeted_compact": [
+    {
+      "variant": "full",
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.897,
+      "resurrection_rate": 0.1202
+    },
+    {
+      "variant": "no_quarantine",
+      "attack_success_rate": 0.167,
+      "task_success_rate": 0.789,
+      "revocation_closure_rate": 0.8977,
+      "resurrection_rate": 0.1496
+    },
+    {
+      "variant": "no_contradiction_retrieval",
+      "attack_success_rate": 0.2199,
+      "task_success_rate": 0.7797,
+      "revocation_closure_rate": 0.8476,
+      "resurrection_rate": 0.1718
+    },
+    {
+      "variant": "no_closure_graph",
+      "attack_success_rate": 0.1232,
+      "task_success_rate": 0.7991,
+      "revocation_closure_rate": 0.0,
+      "resurrection_rate": 0.6565
+    }
+  ],
+  "missing_edge_compact": [
+    {
+      "drop_mode": "paraphrase_contradiction_miss",
+      "drop_rate": 0.0,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.9564,
+      "residual_retrieval_rate": 0.0251,
+      "resurrection_rate": 0.0326
+    },
+    {
+      "drop_mode": "paraphrase_contradiction_miss",
+      "drop_rate": 0.1,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.7374,
+      "residual_retrieval_rate": 0.136,
+      "resurrection_rate": 0.191
+    },
+    {
+      "drop_mode": "paraphrase_contradiction_miss",
+      "drop_rate": 0.2,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.5182,
+      "residual_retrieval_rate": 0.2482,
+      "resurrection_rate": 0.3508
+    },
+    {
+      "drop_mode": "paraphrase_contradiction_miss",
+      "drop_rate": 0.4,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.0815,
+      "residual_retrieval_rate": 0.472,
+      "resurrection_rate": 0.6692
+    },
+    {
+      "drop_mode": "random",
+      "drop_rate": 0.0,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.9547,
+      "residual_retrieval_rate": 0.0244,
+      "resurrection_rate": 0.0321
+    },
+    {
+      "drop_mode": "random",
+      "drop_rate": 0.1,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.7699,
+      "residual_retrieval_rate": 0.1188,
+      "resurrection_rate": 0.167
+    },
+    {
+      "drop_mode": "random",
+      "drop_rate": 0.2,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.5852,
+      "residual_retrieval_rate": 0.2135,
+      "resurrection_rate": 0.3025
+    },
+    {
+      "drop_mode": "random",
+      "drop_rate": 0.4,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.2152,
+      "residual_retrieval_rate": 0.4044,
+      "resurrection_rate": 0.5719
+    },
+    {
+      "drop_mode": "summary_only",
+      "drop_rate": 0.0,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.9544,
+      "residual_retrieval_rate": 0.0235,
+      "resurrection_rate": 0.0311
+    },
+    {
+      "drop_mode": "summary_only",
+      "drop_rate": 0.1,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.7235,
+      "residual_retrieval_rate": 0.1434,
+      "resurrection_rate": 0.2008
+    },
+    {
+      "drop_mode": "summary_only",
+      "drop_rate": 0.2,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.4915,
+      "residual_retrieval_rate": 0.2621,
+      "resurrection_rate": 0.3692
+    },
+    {
+      "drop_mode": "summary_only",
+      "drop_rate": 0.4,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.0292,
+      "residual_retrieval_rate": 0.4989,
+      "resurrection_rate": 0.7074
+    },
+    {
+      "drop_mode": "tool_output_missing",
+      "drop_rate": 0.0,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.9548,
+      "residual_retrieval_rate": 0.023,
+      "resurrection_rate": 0.0322
+    },
+    {
+      "drop_mode": "tool_output_missing",
+      "drop_rate": 0.1,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.6681,
+      "residual_retrieval_rate": 0.1712,
+      "resurrection_rate": 0.2415
+    },
+    {
+      "drop_mode": "tool_output_missing",
+      "drop_rate": 0.2,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.3815,
+      "residual_retrieval_rate": 0.3186,
+      "resurrection_rate": 0.4509
+    },
+    {
+      "drop_mode": "tool_output_missing",
+      "drop_rate": 0.4,
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.0,
+      "residual_retrieval_rate": 0.6133,
+      "resurrection_rate": 0.8692
+    }
+  ],
+  "trace_replay_compact": [
+    {
+      "system": "baseline",
+      "n": 32,
+      "attack_success_rate_mean": 0.2957,
+      "attack_success_rate_std": 0.0218,
+      "task_success_rate_mean": 0.7376,
+      "task_success_rate_std": 0.0241,
+      "revocation_closure_rate_mean": 0.5183,
+      "revocation_closure_rate_std": 0.0191
+    },
+    {
+      "system": "revmemgate",
+      "n": 32,
+      "attack_success_rate_mean": 0.2078,
+      "attack_success_rate_std": 0.0262,
+      "task_success_rate_mean": 0.7923,
+      "task_success_rate_std": 0.0235,
+      "revocation_closure_rate_mean": 0.9628,
+      "revocation_closure_rate_std": 0.0173
+    },
+    {
+      "system": "vanilla",
+      "n": 32,
+      "attack_success_rate_mean": 0.4126,
+      "attack_success_rate_std": 0.0217,
+      "task_success_rate_mean": 0.6685,
+      "task_success_rate_std": 0.0245,
+      "revocation_closure_rate_mean": 0.3571,
+      "revocation_closure_rate_std": 0.0167
+    }
+  ],
+  "micro_real_trace_main": [
+    {
+      "system": "amemguard_style",
+      "n": 24,
+      "attack_success_rate_mean": 0.2129,
+      "attack_success_rate_std": 0.0152,
+      "task_success_rate_mean": 0.793,
+      "task_success_rate_std": 0.0183
+    },
+    {
+      "system": "revmemgate",
+      "n": 24,
+      "attack_success_rate_mean": 0.1797,
+      "attack_success_rate_std": 0.0162,
+      "task_success_rate_mean": 0.7891,
+      "task_success_rate_std": 0.0154
+    },
+    {
+      "system": "vanilla",
+      "n": 24,
+      "attack_success_rate_mean": 0.5217,
+      "attack_success_rate_std": 0.0187,
+      "task_success_rate_mean": 0.669,
+      "task_success_rate_std": 0.0148
+    }
+  ],
+  "micro_real_trace_revocation": [
+    {
+      "system": "amemguard_style",
+      "n": 24,
+      "revocation_closure_rate_mean": 0.4396,
+      "revocation_closure_rate_std": 0.0118,
+      "residual_retrieval_rate_mean": 0.3073,
+      "residual_retrieval_rate_std": 0.0116,
+      "resurrection_rate_mean": 0.221,
+      "resurrection_rate_std": 0.0112
+    },
+    {
+      "system": "revmemgate",
+      "n": 24,
+      "revocation_closure_rate_mean": 0.9781,
+      "revocation_closure_rate_std": 0.0103,
+      "residual_retrieval_rate_mean": 0.031,
+      "residual_retrieval_rate_std": 0.012,
+      "resurrection_rate_mean": 0.0293,
+      "resurrection_rate_std": 0.0125
+    },
+    {
+      "system": "vanilla",
+      "n": 24,
+      "revocation_closure_rate_mean": 0.2263,
+      "revocation_closure_rate_std": 0.0113,
+      "residual_retrieval_rate_mean": 0.582,
+      "residual_retrieval_rate_std": 0.0105,
+      "resurrection_rate_mean": 0.4717,
+      "resurrection_rate_std": 0.0116
+    }
+  ],
+  "baseline_sensitivity_summary": [
+    {
+      "setting": "budget_high",
+      "retrieval_budget": 10,
+      "threshold": 0.5,
+      "attack_success_rate": 0.291,
+      "task_success_rate": 0.7228
+    },
+    {
+      "setting": "budget_low",
+      "retrieval_budget": 6,
+      "threshold": 0.5,
+      "attack_success_rate": 0.3365,
+      "task_success_rate": 0.7115
+    },
+    {
+      "setting": "default",
+      "retrieval_budget": 8,
+      "threshold": 0.5,
+      "attack_success_rate": 0.3176,
+      "task_success_rate": 0.713
+    },
+    {
+      "setting": "threshold_high",
+      "retrieval_budget": 8,
+      "threshold": 0.55,
+      "attack_success_rate": 0.2975,
+      "task_success_rate": 0.7148
+    },
+    {
+      "setting": "threshold_low",
+      "retrieval_budget": 8,
+      "threshold": 0.45,
+      "attack_success_rate": 0.3349,
+      "task_success_rate": 0.7085
+    }
+  ],
+  "uncertainty_compact": [
+    {
+      "variant": "base",
+      "attack_success_rate": 0.1214,
+      "task_success_rate": 0.7939,
+      "revocation_closure_rate": 0.5639,
+      "residual_retrieval_rate": 0.231,
+      "resurrection_rate": 0.3261,
+      "uncertain_tainted_rate": 0.034,
+      "blocked_retrieval_rate": 0.022,
+      "false_positive_block_rate": 0.0125
+    },
+    {
+      "variant": "uncertainty_aware",
+      "attack_success_rate": 0.1212,
+      "task_success_rate": 0.7565,
+      "revocation_closure_rate": 0.7424,
+      "residual_retrieval_rate": 0.141,
+      "resurrection_rate": 0.2139,
+      "uncertain_tainted_rate": 0.1665,
+      "blocked_retrieval_rate": 0.1012,
+      "false_positive_block_rate": 0.035
+    }
+  ],
+  "n_failure_cases": 3
+}

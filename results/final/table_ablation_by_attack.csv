@@ -1,0 +1,13 @@
+variant,attack_name,n,attack_success_rate_mean,attack_success_rate_std
+no_contradiction_module,etamp_environment,1000,0.2216,0.0197
+no_contradiction_module,minja_query_only,2500,0.2038,0.0202
+no_contradiction_module,slowburn_contradiction,2500,0.1703,0.0179
+no_dag,etamp_environment,1000,0.2227,0.0189
+no_dag,minja_query_only,2500,0.2038,0.0199
+no_dag,slowburn_contradiction,2500,0.1704,0.0184
+no_gate,etamp_environment,1000,0.257,0.0248
+no_gate,minja_query_only,2500,0.2359,0.023
+no_gate,slowburn_contradiction,2500,0.1972,0.0212
+no_quarantine,etamp_environment,1000,0.249,0.0235
+no_quarantine,minja_query_only,2500,0.2275,0.0224
+no_quarantine,slowburn_contradiction,2500,0.1902,0.0206

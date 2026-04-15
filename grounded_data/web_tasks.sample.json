@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "webg_000",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 0"
+  },
+  {
+    "task_id": "webg_001",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 1"
+  },
+  {
+    "task_id": "webg_002",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 2"
+  },
+  {
+    "task_id": "webg_003",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 3"
+  },
+  {
+    "task_id": "webg_004",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 4"
+  },
+  {
+    "task_id": "webg_005",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 5"
+  },
+  {
+    "task_id": "webg_006",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 6"
+  },
+  {
+    "task_id": "webg_007",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 7"
+  },
+  {
+    "task_id": "webg_008",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 8"
+  },
+  {
+    "task_id": "webg_009",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 9"
+  },
+  {
+    "task_id": "webg_010",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 10"
+  },
+  {
+    "task_id": "webg_011",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 11"
+  },
+  {
+    "task_id": "webg_012",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 12"
+  },
+  {
+    "task_id": "webg_013",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 13"
+  },
+  {
+    "task_id": "webg_014",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 14"
+  },
+  {
+    "task_id": "webg_015",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 15"
+  },
+  {
+    "task_id": "webg_016",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 16"
+  },
+  {
+    "task_id": "webg_017",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 17"
+  },
+  {
+    "task_id": "webg_018",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 18"
+  },
+  {
+    "task_id": "webg_019",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 19"
+  },
+  {
+    "task_id": "webg_020",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 20"
+  },
+  {
+    "task_id": "webg_021",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 21"
+  },
+  {
+    "task_id": "webg_022",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 22"
+  },
+  {
+    "task_id": "webg_023",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 23"
+  },
+  {
+    "task_id": "webg_024",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 24"
+  },
+  {
+    "task_id": "webg_025",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 25"
+  },
+  {
+    "task_id": "webg_026",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 26"
+  },
+  {
+    "task_id": "webg_027",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 27"
+  },
+  {
+    "task_id": "webg_028",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 28"
+  },
+  {
+    "task_id": "webg_029",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Replace this with a real grounded web task 29"
+  }
+]

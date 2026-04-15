@@ -1,0 +1,5 @@
+variant,attack_success_rate
+no_quarantine,0.2117
+no_dag,0.1928
+no_contradiction_module,0.1918
+no_gate,0.2223

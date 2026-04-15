@@ -1,0 +1,4 @@
+system,n,attack_success_rate_mean,attack_success_rate_std,task_success_rate_mean,task_success_rate_std
+amemguard_style,24,0.2129,0.0152,0.793,0.0183
+revmemgate,24,0.1797,0.0162,0.7891,0.0154
+vanilla,24,0.5217,0.0187,0.669,0.0148

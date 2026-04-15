@@ -1,0 +1,19 @@
+{
+  "suite_name": "edge_drop_robustness",
+  "n_tasks": 24,
+  "n_rows": 768,
+  "drop_modes": [
+    "random",
+    "summary_only"
+  ],
+  "drop_rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "seeds": [
+    11,
+    29
+  ]
+}

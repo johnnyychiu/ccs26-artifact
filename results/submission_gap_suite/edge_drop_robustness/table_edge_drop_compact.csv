@@ -1,0 +1,9 @@
+drop_mode,drop_rate,attack_success_rate,task_success_rate,revocation_closure_rate,residual_retrieval_rate,resurrection_rate
+random,0.0,0.4973,0.7109,0.9556,0.0246,0.0314
+random,0.1,0.4899,0.713,0.7696,0.1182,0.1671
+random,0.2,0.4933,0.7106,0.5838,0.2138,0.3021
+random,0.4,0.498,0.7063,0.2151,0.404,0.572
+summary_only,0.0,0.496,0.7093,0.9554,0.0231,0.0321
+summary_only,0.1,0.5016,0.7107,0.7244,0.1428,0.1997
+summary_only,0.2,0.4953,0.7103,0.4916,0.2605,0.371
+summary_only,0.4,0.49,0.7133,0.0303,0.4992,0.7062

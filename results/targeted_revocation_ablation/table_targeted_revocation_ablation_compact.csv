@@ -1,0 +1,5 @@
+variant,attack_success_rate,task_success_rate,revocation_closure_rate,resurrection_rate
+full,0.1326,0.7913,0.8972,0.1201
+no_quarantine,0.1801,0.7851,0.897,0.1498
+no_contradiction_retrieval,0.2342,0.7767,0.847,0.1721
+no_closure_graph,0.1322,0.7913,0.0,0.6568

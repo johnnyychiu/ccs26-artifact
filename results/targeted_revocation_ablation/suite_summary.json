@@ -1,0 +1,17 @@
+{
+  "suite_name": "targeted_revocation_ablation",
+  "n_tasks": 36,
+  "n_variants": 4,
+  "n_seeds": 2,
+  "n_cases": 576,
+  "variants": [
+    "full",
+    "no_quarantine",
+    "no_contradiction_retrieval",
+    "no_closure_graph"
+  ],
+  "seeds": [
+    11,
+    29
+  ]
+}

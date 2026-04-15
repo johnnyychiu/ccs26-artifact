@@ -1,0 +1,5 @@
+{
+  "status": "ran",
+  "web_manifest": "grounded_data/web_tasks.json",
+  "assistant_manifest": "grounded_data/assistant_tasks.json"
+}

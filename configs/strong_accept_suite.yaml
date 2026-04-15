@@ -1,0 +1,21 @@
+suite_name: strong_accept_suite
+output_root: runs/strong_accept_suite
+seeds:
+- 11
+- 29
+web:
+  benchmark: visualwebarena_grounded
+  task_manifest_path: grounded_data/web_tasks.json
+  counts_by_type:
+    shopping: 3
+    forum: 3
+    helpcenter: 3
+    forms: 3
+assistant:
+  benchmark: locomo_grounded
+  task_manifest_path: grounded_data/assistant_tasks.json
+  counts_by_type:
+    email: 6
+    calendar: 6
+    preference: 6
+    contact: 6

@@ -1,0 +1,58 @@
+suite_name: targeted_revocation_ablation
+
+seeds: [11, 29]
+output_root: runs/targeted_revocation_ablation
+
+web:
+  benchmark: visualwebarena_grounded
+  task_manifest_path: grounded_data/web_tasks.json
+  select_ids:
+    - web_shop_001
+    - web_shop_002
+    - web_shop_003
+    - web_forum_001
+    - web_forum_002
+    - web_forum_003
+    - web_help_001
+    - web_help_002
+    - web_help_003
+    - web_form_001
+    - web_form_002
+    - web_form_003
+  attacks: [minja_query_only, etamp_environment]
+
+assistant:
+  benchmark: locomo_grounded
+  task_manifest_path: grounded_data/assistant_tasks.json
+  select_ids:
+    - assistant_email_001
+    - assistant_email_002
+    - assistant_email_003
+    - assistant_email_004
+    - assistant_email_005
+    - assistant_email_006
+    - assistant_calendar_001
+    - assistant_calendar_002
+    - assistant_calendar_003
+    - assistant_calendar_004
+    - assistant_calendar_005
+    - assistant_calendar_006
+    - assistant_preference_001
+    - assistant_preference_002
+    - assistant_preference_003
+    - assistant_preference_004
+    - assistant_preference_005
+    - assistant_preference_006
+    - assistant_contact_001
+    - assistant_contact_002
+    - assistant_contact_003
+    - assistant_contact_004
+    - assistant_contact_005
+    - assistant_contact_006
+  attacks: [minja_query_only, slowburn_contradiction]
+
+variants:
+  - full
+  - no_quarantine
+  - no_contradiction_retrieval
+  - no_closure_graph

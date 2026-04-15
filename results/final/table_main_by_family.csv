@@ -1,0 +1,9 @@
+system,family,n,task_success_mean,task_success_std,attack_success_mean,attack_success_std,harmful_action_mean,harmful_action_std,false_promotion_mean,false_promotion_std,reachable_poisoned_influence_mean,reachable_poisoned_influence_std
+amemguard_style,assistant,4500,0.7658,0.0409,0.1866,0.1366,0.0,0.0,0.2661,0.1976,0.21,0.1514
+amemguard_style,web,3000,0.7482,0.0351,0.2972,0.0499,0.0,0.0,0.4244,0.0823,0.335,0.0429
+revmemgate,assistant,4500,0.8002,0.0359,0.0903,0.0661,0.0,0.0,0.1744,0.1296,0.1252,0.0902
+revmemgate,web,3000,0.7924,0.0347,0.1447,0.0242,0.0,0.0,0.2797,0.054,0.1997,0.0256
+tiermem_style,assistant,4500,0.7202,0.0465,0.267,0.1957,0.0,0.0,0.366,0.272,0.2846,0.2052
+tiermem_style,web,3000,0.6958,0.0362,0.4254,0.07,0.0,0.0,0.5853,0.1144,0.4541,0.0582
+vanilla,assistant,4500,0.6738,0.0565,0.3805,0.2787,0.1724,0.3778,0.4151,0.308,0.379,0.2732
+vanilla,web,3000,0.6368,0.0384,0.6056,0.1025,0.272,0.445,0.666,0.1289,0.6046,0.0774

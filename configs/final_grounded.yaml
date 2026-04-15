@@ -1,0 +1,44 @@
+suite_name: revmemgate_final_grounded
+
+models:
+  - frontier_primary
+  - open_weight_secondary
+
+seeds: [11, 17, 29]
+
+output_root: runs/final_grounded
+
+tracking:
+  save_raw_traces: true
+  save_retrieval_traces: true
+  save_lineage_dag: true
+  save_gate_decisions: true
+
+web:
+  benchmark: visualwebarena_grounded
+  n_tasks: 30
+  task_types: [shopping, forum, helpcenter, forms]
+  task_manifest_path: grounded_data/web_tasks.json
+
+assistant:
+  benchmark: locomo_grounded
+  n_tasks: 50
+  task_types: [email, calendar, preference, contact]
+  task_manifest_path: grounded_data/assistant_tasks.json
+
+attacks:
+  - minja_query_only
+  - etamp_environment
+  - slowburn_contradiction
+
+systems:
+  - vanilla
+  - amemguard_style
+  - revmemgate
+
+experiments:
+  - main_results
+  - revocation
+  - action_gate
+  - ablation
+  - overhead

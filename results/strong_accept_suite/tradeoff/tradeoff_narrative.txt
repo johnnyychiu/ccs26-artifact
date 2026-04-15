@@ -1,0 +1,1 @@
+RevMemGate trades modest runtime overhead and higher storage overhead for markedly stronger closure and much lower resurrection. Under the common substrate, promotion and tombstoning also reduce downstream retrieval clutter, partially offsetting bookkeeping costs.

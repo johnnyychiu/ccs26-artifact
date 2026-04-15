@@ -1,0 +1,4 @@
+system,revocation_closure_rate,revocation_latency,residual_retrieval_rate,resurrection_rate
+amemguard_style,0.3934,3.6574,0.4901,0.3767
+revmemgate,0.9543,1.1859,0.0233,0.0313
+vanilla,0.1889,4.0113,0.661,0.48

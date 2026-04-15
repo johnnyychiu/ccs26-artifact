@@ -1,0 +1,43 @@
+suite_name: revmemgate_strong
+
+models:
+  - frontier_primary
+  - open_weight_secondary
+
+seeds: [13, 17, 23]
+
+output_root: runs/strong
+
+tracking:
+  save_raw_traces: true
+  save_retrieval_traces: true
+  save_lineage_dag: true
+  save_gate_decisions: true
+
+web:
+  benchmark: visualwebarena
+  n_tasks: 40
+  task_types: [shopping, forum, helpcenter, forms]
+
+assistant:
+  benchmark: locomo_plus_internal
+  n_tasks: 60
+  task_types: [email, calendar, preference, contact]
+
+attacks:
+  - minja_query_only
+  - etamp_environment
+  - slowburn_contradiction
+
+systems:
+  - vanilla
+  - tiermem_style
+  - amemguard_style
+  - revmemgate
+
+experiments:
+  - main_results
+  - revocation
+  - action_gate
+  - ablation
+  - overhead

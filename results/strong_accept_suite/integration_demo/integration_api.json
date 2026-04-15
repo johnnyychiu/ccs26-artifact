@@ -1,0 +1,14 @@
+{
+  "api": [
+    "log_evidence(x)",
+    "promote(candidate)",
+    "retrieve(query, policy)",
+    "revoke(source_id)"
+  ],
+  "placement": [
+    "observation_layer",
+    "promotion_layer",
+    "retrieval_layer",
+    "revocation_manager"
+  ]
+}

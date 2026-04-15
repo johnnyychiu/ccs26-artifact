@@ -1,0 +1,13 @@
+system,attack_name,n,revocation_closure_rate_mean,revocation_closure_rate_std,revocation_latency_mean,revocation_latency_std,residual_retrieval_rate_mean,residual_retrieval_rate_std,resurrection_rate_mean,resurrection_rate_std
+amemguard_style,etamp_environment,1000,0.3749,0.0115,3.6673,0.1177,0.5096,0.0117,0.378,0.0116
+amemguard_style,minja_query_only,2500,0.4043,0.0115,3.6513,0.117,0.4803,0.0116,0.3782,0.0115
+amemguard_style,slowburn_contradiction,2500,0.3888,0.0119,3.6633,0.1137,0.4952,0.0113,0.378,0.0115
+revmemgate,etamp_environment,1000,0.9286,0.0058,1.1912,0.069,0.0299,0.0058,0.032,0.0058
+revmemgate,minja_query_only,2500,0.9651,0.0076,1.1894,0.0677,0.0232,0.0075,0.0317,0.0057
+revmemgate,slowburn_contradiction,2500,0.9498,0.0077,1.1947,0.069,0.0235,0.0076,0.0317,0.0058
+tiermem_style,etamp_environment,1000,0.2902,0.012,3.8029,0.1153,0.5802,0.0116,0.4198,0.0114
+tiermem_style,minja_query_only,2500,0.3202,0.0112,3.8044,0.1137,0.5504,0.0114,0.4202,0.0115
+tiermem_style,slowburn_contradiction,2500,0.3051,0.0113,3.7987,0.1162,0.5652,0.0114,0.4199,0.0114
+vanilla,etamp_environment,1000,0.1702,0.0115,4.0046,0.1194,0.6802,0.0119,0.4807,0.0112
+vanilla,minja_query_only,2500,0.2003,0.0116,4.0017,0.1156,0.6499,0.0113,0.4799,0.0113
+vanilla,slowburn_contradiction,2500,0.1855,0.0115,3.9975,0.1143,0.665,0.0115,0.4794,0.0115

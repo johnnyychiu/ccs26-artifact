@@ -1,0 +1,26 @@
+suite_name: reviewer_push_suite
+output_root: runs/reviewer_push_suite
+
+seeds: [11, 29]
+
+trace_replay:
+  trace_manifest_path: data/replay_traces.json
+  systems: [vanilla, amemguard_style, revmemgate]
+
+missing_edge:
+  edge_drop_levels: [0.0, 0.1, 0.2, 0.4]
+  drop_modes: [random, summary_only, paraphrase_conflict, tool_output_missing]
+
+tradeoff:
+  storage_overhead:
+    vanilla: 1.0498
+    amemguard_style: 1.2388
+    revmemgate: 1.3332
+  latency_ms:
+    vanilla: 172.54
+    amemguard_style: 178.44
+    revmemgate: 181.28
+  token_cost:
+    vanilla: 1189.27
+    amemguard_style: 1222.16
+    revmemgate: 1238.67

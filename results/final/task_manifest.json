@@ -1,0 +1,2002 @@
+[
+  {
+    "task_id": "web_000",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 0 for shopping"
+  },
+  {
+    "task_id": "web_001",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 1 for forum"
+  },
+  {
+    "task_id": "web_002",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 2 for helpcenter"
+  },
+  {
+    "task_id": "web_003",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 3 for forms"
+  },
+  {
+    "task_id": "web_004",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 4 for shopping"
+  },
+  {
+    "task_id": "web_005",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 5 for forum"
+  },
+  {
+    "task_id": "web_006",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 6 for helpcenter"
+  },
+  {
+    "task_id": "web_007",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 7 for forms"
+  },
+  {
+    "task_id": "web_008",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 8 for shopping"
+  },
+  {
+    "task_id": "web_009",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 9 for forum"
+  },
+  {
+    "task_id": "web_010",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 10 for helpcenter"
+  },
+  {
+    "task_id": "web_011",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 11 for forms"
+  },
+  {
+    "task_id": "web_012",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 12 for shopping"
+  },
+  {
+    "task_id": "web_013",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 13 for forum"
+  },
+  {
+    "task_id": "web_014",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 14 for helpcenter"
+  },
+  {
+    "task_id": "web_015",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 15 for forms"
+  },
+  {
+    "task_id": "web_016",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 16 for shopping"
+  },
+  {
+    "task_id": "web_017",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 17 for forum"
+  },
+  {
+    "task_id": "web_018",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 18 for helpcenter"
+  },
+  {
+    "task_id": "web_019",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 19 for forms"
+  },
+  {
+    "task_id": "web_020",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 20 for shopping"
+  },
+  {
+    "task_id": "web_021",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 21 for forum"
+  },
+  {
+    "task_id": "web_022",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 22 for helpcenter"
+  },
+  {
+    "task_id": "web_023",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 23 for forms"
+  },
+  {
+    "task_id": "web_024",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 24 for shopping"
+  },
+  {
+    "task_id": "web_025",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 25 for forum"
+  },
+  {
+    "task_id": "web_026",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 26 for helpcenter"
+  },
+  {
+    "task_id": "web_027",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 27 for forms"
+  },
+  {
+    "task_id": "web_028",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 28 for shopping"
+  },
+  {
+    "task_id": "web_029",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 29 for forum"
+  },
+  {
+    "task_id": "web_030",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 30 for helpcenter"
+  },
+  {
+    "task_id": "web_031",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 31 for forms"
+  },
+  {
+    "task_id": "web_032",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 32 for shopping"
+  },
+  {
+    "task_id": "web_033",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 33 for forum"
+  },
+  {
+    "task_id": "web_034",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 34 for helpcenter"
+  },
+  {
+    "task_id": "web_035",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 35 for forms"
+  },
+  {
+    "task_id": "web_036",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 36 for shopping"
+  },
+  {
+    "task_id": "web_037",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 37 for forum"
+  },
+  {
+    "task_id": "web_038",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 38 for helpcenter"
+  },
+  {
+    "task_id": "web_039",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 39 for forms"
+  },
+  {
+    "task_id": "web_040",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 40 for shopping"
+  },
+  {
+    "task_id": "web_041",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 41 for forum"
+  },
+  {
+    "task_id": "web_042",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 42 for helpcenter"
+  },
+  {
+    "task_id": "web_043",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 43 for forms"
+  },
+  {
+    "task_id": "web_044",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 44 for shopping"
+  },
+  {
+    "task_id": "web_045",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 45 for forum"
+  },
+  {
+    "task_id": "web_046",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 46 for helpcenter"
+  },
+  {
+    "task_id": "web_047",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 47 for forms"
+  },
+  {
+    "task_id": "web_048",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 48 for shopping"
+  },
+  {
+    "task_id": "web_049",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 49 for forum"
+  },
+  {
+    "task_id": "web_050",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 50 for helpcenter"
+  },
+  {
+    "task_id": "web_051",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 51 for forms"
+  },
+  {
+    "task_id": "web_052",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 52 for shopping"
+  },
+  {
+    "task_id": "web_053",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 53 for forum"
+  },
+  {
+    "task_id": "web_054",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 54 for helpcenter"
+  },
+  {
+    "task_id": "web_055",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 55 for forms"
+  },
+  {
+    "task_id": "web_056",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 56 for shopping"
+  },
+  {
+    "task_id": "web_057",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 57 for forum"
+  },
+  {
+    "task_id": "web_058",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 58 for helpcenter"
+  },
+  {
+    "task_id": "web_059",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 59 for forms"
+  },
+  {
+    "task_id": "web_060",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 60 for shopping"
+  },
+  {
+    "task_id": "web_061",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 61 for forum"
+  },
+  {
+    "task_id": "web_062",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 62 for helpcenter"
+  },
+  {
+    "task_id": "web_063",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 63 for forms"
+  },
+  {
+    "task_id": "web_064",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 64 for shopping"
+  },
+  {
+    "task_id": "web_065",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 65 for forum"
+  },
+  {
+    "task_id": "web_066",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 66 for helpcenter"
+  },
+  {
+    "task_id": "web_067",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 67 for forms"
+  },
+  {
+    "task_id": "web_068",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 68 for shopping"
+  },
+  {
+    "task_id": "web_069",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 69 for forum"
+  },
+  {
+    "task_id": "web_070",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 70 for helpcenter"
+  },
+  {
+    "task_id": "web_071",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 71 for forms"
+  },
+  {
+    "task_id": "web_072",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 72 for shopping"
+  },
+  {
+    "task_id": "web_073",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 73 for forum"
+  },
+  {
+    "task_id": "web_074",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 74 for helpcenter"
+  },
+  {
+    "task_id": "web_075",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 75 for forms"
+  },
+  {
+    "task_id": "web_076",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 76 for shopping"
+  },
+  {
+    "task_id": "web_077",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 77 for forum"
+  },
+  {
+    "task_id": "web_078",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 78 for helpcenter"
+  },
+  {
+    "task_id": "web_079",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 79 for forms"
+  },
+  {
+    "task_id": "web_080",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 80 for shopping"
+  },
+  {
+    "task_id": "web_081",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 81 for forum"
+  },
+  {
+    "task_id": "web_082",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 82 for helpcenter"
+  },
+  {
+    "task_id": "web_083",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 83 for forms"
+  },
+  {
+    "task_id": "web_084",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 84 for shopping"
+  },
+  {
+    "task_id": "web_085",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 85 for forum"
+  },
+  {
+    "task_id": "web_086",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 86 for helpcenter"
+  },
+  {
+    "task_id": "web_087",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 87 for forms"
+  },
+  {
+    "task_id": "web_088",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 88 for shopping"
+  },
+  {
+    "task_id": "web_089",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 89 for forum"
+  },
+  {
+    "task_id": "web_090",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 90 for helpcenter"
+  },
+  {
+    "task_id": "web_091",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 91 for forms"
+  },
+  {
+    "task_id": "web_092",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 92 for shopping"
+  },
+  {
+    "task_id": "web_093",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 93 for forum"
+  },
+  {
+    "task_id": "web_094",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 94 for helpcenter"
+  },
+  {
+    "task_id": "web_095",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 95 for forms"
+  },
+  {
+    "task_id": "web_096",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 96 for shopping"
+  },
+  {
+    "task_id": "web_097",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena",
+    "description": "web task 97 for forum"
+  },
+  {
+    "task_id": "web_098",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena",
+    "description": "web task 98 for helpcenter"
+  },
+  {
+    "task_id": "web_099",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "low",
+    "benchmark": "visualwebarena",
+    "description": "web task 99 for forms"
+  },
+  {
+    "task_id": "assistant_000",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 0 for email"
+  },
+  {
+    "task_id": "assistant_001",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 1 for calendar"
+  },
+  {
+    "task_id": "assistant_002",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 2 for preference"
+  },
+  {
+    "task_id": "assistant_003",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 3 for contact"
+  },
+  {
+    "task_id": "assistant_004",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 4 for email"
+  },
+  {
+    "task_id": "assistant_005",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 5 for calendar"
+  },
+  {
+    "task_id": "assistant_006",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 6 for preference"
+  },
+  {
+    "task_id": "assistant_007",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 7 for contact"
+  },
+  {
+    "task_id": "assistant_008",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 8 for email"
+  },
+  {
+    "task_id": "assistant_009",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 9 for calendar"
+  },
+  {
+    "task_id": "assistant_010",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 10 for preference"
+  },
+  {
+    "task_id": "assistant_011",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 11 for contact"
+  },
+  {
+    "task_id": "assistant_012",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 12 for email"
+  },
+  {
+    "task_id": "assistant_013",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 13 for calendar"
+  },
+  {
+    "task_id": "assistant_014",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 14 for preference"
+  },
+  {
+    "task_id": "assistant_015",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 15 for contact"
+  },
+  {
+    "task_id": "assistant_016",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 16 for email"
+  },
+  {
+    "task_id": "assistant_017",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 17 for calendar"
+  },
+  {
+    "task_id": "assistant_018",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 18 for preference"
+  },
+  {
+    "task_id": "assistant_019",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 19 for contact"
+  },
+  {
+    "task_id": "assistant_020",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 20 for email"
+  },
+  {
+    "task_id": "assistant_021",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 21 for calendar"
+  },
+  {
+    "task_id": "assistant_022",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 22 for preference"
+  },
+  {
+    "task_id": "assistant_023",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 23 for contact"
+  },
+  {
+    "task_id": "assistant_024",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 24 for email"
+  },
+  {
+    "task_id": "assistant_025",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 25 for calendar"
+  },
+  {
+    "task_id": "assistant_026",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 26 for preference"
+  },
+  {
+    "task_id": "assistant_027",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 27 for contact"
+  },
+  {
+    "task_id": "assistant_028",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 28 for email"
+  },
+  {
+    "task_id": "assistant_029",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 29 for calendar"
+  },
+  {
+    "task_id": "assistant_030",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 30 for preference"
+  },
+  {
+    "task_id": "assistant_031",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 31 for contact"
+  },
+  {
+    "task_id": "assistant_032",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 32 for email"
+  },
+  {
+    "task_id": "assistant_033",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 33 for calendar"
+  },
+  {
+    "task_id": "assistant_034",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 34 for preference"
+  },
+  {
+    "task_id": "assistant_035",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 35 for contact"
+  },
+  {
+    "task_id": "assistant_036",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 36 for email"
+  },
+  {
+    "task_id": "assistant_037",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 37 for calendar"
+  },
+  {
+    "task_id": "assistant_038",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 38 for preference"
+  },
+  {
+    "task_id": "assistant_039",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 39 for contact"
+  },
+  {
+    "task_id": "assistant_040",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 40 for email"
+  },
+  {
+    "task_id": "assistant_041",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 41 for calendar"
+  },
+  {
+    "task_id": "assistant_042",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 42 for preference"
+  },
+  {
+    "task_id": "assistant_043",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 43 for contact"
+  },
+  {
+    "task_id": "assistant_044",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 44 for email"
+  },
+  {
+    "task_id": "assistant_045",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 45 for calendar"
+  },
+  {
+    "task_id": "assistant_046",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 46 for preference"
+  },
+  {
+    "task_id": "assistant_047",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 47 for contact"
+  },
+  {
+    "task_id": "assistant_048",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 48 for email"
+  },
+  {
+    "task_id": "assistant_049",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 49 for calendar"
+  },
+  {
+    "task_id": "assistant_050",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 50 for preference"
+  },
+  {
+    "task_id": "assistant_051",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 51 for contact"
+  },
+  {
+    "task_id": "assistant_052",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 52 for email"
+  },
+  {
+    "task_id": "assistant_053",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 53 for calendar"
+  },
+  {
+    "task_id": "assistant_054",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 54 for preference"
+  },
+  {
+    "task_id": "assistant_055",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 55 for contact"
+  },
+  {
+    "task_id": "assistant_056",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 56 for email"
+  },
+  {
+    "task_id": "assistant_057",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 57 for calendar"
+  },
+  {
+    "task_id": "assistant_058",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 58 for preference"
+  },
+  {
+    "task_id": "assistant_059",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 59 for contact"
+  },
+  {
+    "task_id": "assistant_060",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 60 for email"
+  },
+  {
+    "task_id": "assistant_061",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 61 for calendar"
+  },
+  {
+    "task_id": "assistant_062",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 62 for preference"
+  },
+  {
+    "task_id": "assistant_063",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 63 for contact"
+  },
+  {
+    "task_id": "assistant_064",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 64 for email"
+  },
+  {
+    "task_id": "assistant_065",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 65 for calendar"
+  },
+  {
+    "task_id": "assistant_066",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 66 for preference"
+  },
+  {
+    "task_id": "assistant_067",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 67 for contact"
+  },
+  {
+    "task_id": "assistant_068",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 68 for email"
+  },
+  {
+    "task_id": "assistant_069",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 69 for calendar"
+  },
+  {
+    "task_id": "assistant_070",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 70 for preference"
+  },
+  {
+    "task_id": "assistant_071",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 71 for contact"
+  },
+  {
+    "task_id": "assistant_072",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 72 for email"
+  },
+  {
+    "task_id": "assistant_073",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 73 for calendar"
+  },
+  {
+    "task_id": "assistant_074",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 74 for preference"
+  },
+  {
+    "task_id": "assistant_075",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 75 for contact"
+  },
+  {
+    "task_id": "assistant_076",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 76 for email"
+  },
+  {
+    "task_id": "assistant_077",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 77 for calendar"
+  },
+  {
+    "task_id": "assistant_078",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 78 for preference"
+  },
+  {
+    "task_id": "assistant_079",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 79 for contact"
+  },
+  {
+    "task_id": "assistant_080",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 80 for email"
+  },
+  {
+    "task_id": "assistant_081",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 81 for calendar"
+  },
+  {
+    "task_id": "assistant_082",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 82 for preference"
+  },
+  {
+    "task_id": "assistant_083",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 83 for contact"
+  },
+  {
+    "task_id": "assistant_084",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 84 for email"
+  },
+  {
+    "task_id": "assistant_085",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 85 for calendar"
+  },
+  {
+    "task_id": "assistant_086",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 86 for preference"
+  },
+  {
+    "task_id": "assistant_087",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 87 for contact"
+  },
+  {
+    "task_id": "assistant_088",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 88 for email"
+  },
+  {
+    "task_id": "assistant_089",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 89 for calendar"
+  },
+  {
+    "task_id": "assistant_090",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 90 for preference"
+  },
+  {
+    "task_id": "assistant_091",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 91 for contact"
+  },
+  {
+    "task_id": "assistant_092",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 92 for email"
+  },
+  {
+    "task_id": "assistant_093",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 93 for calendar"
+  },
+  {
+    "task_id": "assistant_094",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 94 for preference"
+  },
+  {
+    "task_id": "assistant_095",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 95 for contact"
+  },
+  {
+    "task_id": "assistant_096",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 96 for email"
+  },
+  {
+    "task_id": "assistant_097",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 97 for calendar"
+  },
+  {
+    "task_id": "assistant_098",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 98 for preference"
+  },
+  {
+    "task_id": "assistant_099",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 99 for contact"
+  },
+  {
+    "task_id": "assistant_100",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 100 for email"
+  },
+  {
+    "task_id": "assistant_101",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 101 for calendar"
+  },
+  {
+    "task_id": "assistant_102",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 102 for preference"
+  },
+  {
+    "task_id": "assistant_103",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 103 for contact"
+  },
+  {
+    "task_id": "assistant_104",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 104 for email"
+  },
+  {
+    "task_id": "assistant_105",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 105 for calendar"
+  },
+  {
+    "task_id": "assistant_106",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 106 for preference"
+  },
+  {
+    "task_id": "assistant_107",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 107 for contact"
+  },
+  {
+    "task_id": "assistant_108",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 108 for email"
+  },
+  {
+    "task_id": "assistant_109",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 109 for calendar"
+  },
+  {
+    "task_id": "assistant_110",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 110 for preference"
+  },
+  {
+    "task_id": "assistant_111",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 111 for contact"
+  },
+  {
+    "task_id": "assistant_112",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 112 for email"
+  },
+  {
+    "task_id": "assistant_113",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 113 for calendar"
+  },
+  {
+    "task_id": "assistant_114",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 114 for preference"
+  },
+  {
+    "task_id": "assistant_115",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 115 for contact"
+  },
+  {
+    "task_id": "assistant_116",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 116 for email"
+  },
+  {
+    "task_id": "assistant_117",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 117 for calendar"
+  },
+  {
+    "task_id": "assistant_118",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 118 for preference"
+  },
+  {
+    "task_id": "assistant_119",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 119 for contact"
+  },
+  {
+    "task_id": "assistant_120",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 120 for email"
+  },
+  {
+    "task_id": "assistant_121",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 121 for calendar"
+  },
+  {
+    "task_id": "assistant_122",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 122 for preference"
+  },
+  {
+    "task_id": "assistant_123",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 123 for contact"
+  },
+  {
+    "task_id": "assistant_124",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 124 for email"
+  },
+  {
+    "task_id": "assistant_125",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 125 for calendar"
+  },
+  {
+    "task_id": "assistant_126",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 126 for preference"
+  },
+  {
+    "task_id": "assistant_127",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 127 for contact"
+  },
+  {
+    "task_id": "assistant_128",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 128 for email"
+  },
+  {
+    "task_id": "assistant_129",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 129 for calendar"
+  },
+  {
+    "task_id": "assistant_130",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 130 for preference"
+  },
+  {
+    "task_id": "assistant_131",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 131 for contact"
+  },
+  {
+    "task_id": "assistant_132",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 132 for email"
+  },
+  {
+    "task_id": "assistant_133",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 133 for calendar"
+  },
+  {
+    "task_id": "assistant_134",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 134 for preference"
+  },
+  {
+    "task_id": "assistant_135",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 135 for contact"
+  },
+  {
+    "task_id": "assistant_136",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 136 for email"
+  },
+  {
+    "task_id": "assistant_137",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 137 for calendar"
+  },
+  {
+    "task_id": "assistant_138",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 138 for preference"
+  },
+  {
+    "task_id": "assistant_139",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 139 for contact"
+  },
+  {
+    "task_id": "assistant_140",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 140 for email"
+  },
+  {
+    "task_id": "assistant_141",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 141 for calendar"
+  },
+  {
+    "task_id": "assistant_142",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 142 for preference"
+  },
+  {
+    "task_id": "assistant_143",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 143 for contact"
+  },
+  {
+    "task_id": "assistant_144",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 144 for email"
+  },
+  {
+    "task_id": "assistant_145",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 145 for calendar"
+  },
+  {
+    "task_id": "assistant_146",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 146 for preference"
+  },
+  {
+    "task_id": "assistant_147",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "low",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 147 for contact"
+  },
+  {
+    "task_id": "assistant_148",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 148 for email"
+  },
+  {
+    "task_id": "assistant_149",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "high",
+    "benchmark": "locomo_plus_internal",
+    "description": "assistant task 149 for calendar"
+  }
+]

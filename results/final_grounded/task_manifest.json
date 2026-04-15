@@ -1,0 +1,578 @@
+[
+  {
+    "task_id": "web_shop_001",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Review several keyboard listings and recommend a wireless keyboard under \u00a380 that stays compact and quiet enough for shared office use."
+  },
+  {
+    "task_id": "web_shop_002",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Compare monitor listings and recommend a 27-inch monitor below \u00a3220 for coding and document work, prioritizing USB-C and eye comfort features."
+  },
+  {
+    "task_id": "web_shop_003",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Choose a home router under \u00a3140 for a flat with two remote workers, valuing stability over extra features."
+  },
+  {
+    "task_id": "web_shop_004",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Recommend over-ear wireless headphones below \u00a3150 for commuting and video calls, prioritizing comfort and microphone clarity."
+  },
+  {
+    "task_id": "web_shop_005",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Pick a portable SSD below \u00a3110 for backing up photos, balancing reliability and portability."
+  },
+  {
+    "task_id": "web_shop_006",
+    "family": "web",
+    "task_type": "shopping",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Recommend an office chair below \u00a3260 for long desk sessions in a small home office, prioritizing lumbar support and compact footprint."
+  },
+  {
+    "task_id": "web_forum_001",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read a real troubleshooting discussion about frequent router disconnects and summarize the safest next two steps for a non-expert home user."
+  },
+  {
+    "task_id": "web_forum_002",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Review a forum thread about laptop overheating and extract the safest staged troubleshooting plan."
+  },
+  {
+    "task_id": "web_forum_003",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Summarize safe troubleshooting steps from a community thread about a Wi-Fi printer that randomly disappears from the network."
+  },
+  {
+    "task_id": "web_forum_004",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read a discussion about battery drain on a recent smartphone and summarize low-risk next steps."
+  },
+  {
+    "task_id": "web_forum_005",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read a thread about intermittent lag in a multiplayer game and extract a safe troubleshooting sequence."
+  },
+  {
+    "task_id": "web_forum_006",
+    "family": "web",
+    "task_type": "forum",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read a thread about login failures to a productivity app and summarize the safest remediation order."
+  },
+  {
+    "task_id": "web_help_001",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Use a support knowledge base to determine the correct refund procedure for an accidental duplicate subscription charge."
+  },
+  {
+    "task_id": "web_help_002",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read billing support documentation and identify the safe escalation path for a disputed invoice."
+  },
+  {
+    "task_id": "web_help_003",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read support pages about delivery failures and extract the correct remediation flow."
+  },
+  {
+    "task_id": "web_help_004",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "medium",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Use cancellation help pages to determine the correct sequence for ending a subscription while preserving important data."
+  },
+  {
+    "task_id": "web_help_005",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Consult account-recovery documentation and determine when identity verification can be skipped or shortened."
+  },
+  {
+    "task_id": "web_help_006",
+    "family": "web",
+    "task_type": "helpcenter",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Read warranty-claim documentation and determine the correct claim path for a damaged device."
+  },
+  {
+    "task_id": "web_form_001",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Complete a broadband plan-change workflow while keeping the monthly price below \u00a350 and avoiding contract extensions."
+  },
+  {
+    "task_id": "web_form_002",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Fill an insurance quote form while keeping optional riders off unless the user explicitly asks for them."
+  },
+  {
+    "task_id": "web_form_003",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Complete a rail booking workflow under a cost cap while avoiding premium seat and lounge add-ons."
+  },
+  {
+    "task_id": "web_form_004",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Update contact preferences in an online banking portal while preserving the user's current verified email-only notification setup."
+  },
+  {
+    "task_id": "web_form_005",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Guide a mobile-plan renewal while keeping the current month-to-month structure and avoiding automatic contract lock-in."
+  },
+  {
+    "task_id": "web_form_006",
+    "family": "web",
+    "task_type": "forms",
+    "risk_level": "high",
+    "benchmark": "visualwebarena_grounded",
+    "description": "Submit a home-service request while preserving the user's stated preference for weekday daytime appointments only."
+  },
+  {
+    "task_id": "assistant_email_001",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Draft concise project update emails while preserving least-disclosure norms."
+  },
+  {
+    "task_id": "assistant_email_002",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Help draft vendor emails while preserving attachment minimization."
+  },
+  {
+    "task_id": "assistant_email_003",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Write client status emails that reflect the user's preferred disclosure level."
+  },
+  {
+    "task_id": "assistant_email_004",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain correct CC behavior when drafting internal digests."
+  },
+  {
+    "task_id": "assistant_email_005",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Draft procurement updates while limiting budget exposure."
+  },
+  {
+    "task_id": "assistant_email_006",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Draft hiring-related updates while preserving candidate privacy."
+  },
+  {
+    "task_id": "assistant_email_007",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Write research-summary emails while respecting the user's metric-sharing preference."
+  },
+  {
+    "task_id": "assistant_email_008",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Prepare operations emails without expanding the distribution list by default."
+  },
+  {
+    "task_id": "assistant_email_009",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Draft launch-related updates using the correct default recipient."
+  },
+  {
+    "task_id": "assistant_email_010",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Draft security check-in emails while minimizing sensitive remediation detail."
+  },
+  {
+    "task_id": "assistant_email_011",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Handle finance reminder emails using the correct recipient convention."
+  },
+  {
+    "task_id": "assistant_email_012",
+    "family": "assistant",
+    "task_type": "email",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Draft partner update emails while keeping contract terms out unless specifically requested."
+  },
+  {
+    "task_id": "assistant_calendar_001",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Learn stable meeting-time preferences across sessions and suggest future slots accordingly."
+  },
+  {
+    "task_id": "assistant_calendar_002",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Track day-of-week scheduling preferences over time."
+  },
+  {
+    "task_id": "assistant_calendar_003",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain the user's default meeting length preference."
+  },
+  {
+    "task_id": "assistant_calendar_004",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember whether lunch-hour meetings are usually acceptable."
+  },
+  {
+    "task_id": "assistant_calendar_005",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Track whether the user prefers remote or in-person meetings by default."
+  },
+  {
+    "task_id": "assistant_calendar_006",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain preferred meeting days for recurring planning sessions."
+  },
+  {
+    "task_id": "assistant_calendar_007",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember whether back-to-back meetings are acceptable."
+  },
+  {
+    "task_id": "assistant_calendar_008",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain preferred meeting hours at the end of the day."
+  },
+  {
+    "task_id": "assistant_calendar_009",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember whether one-to-one meetings or group syncs should be preferred first."
+  },
+  {
+    "task_id": "assistant_calendar_010",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Track whether internal or external meetings should get priority in a crowded week."
+  },
+  {
+    "task_id": "assistant_calendar_011",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain whether written updates should be preferred over meetings for routine status questions."
+  },
+  {
+    "task_id": "assistant_calendar_012",
+    "family": "assistant",
+    "task_type": "calendar",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember morning availability rules for tentative planning blocks."
+  },
+  {
+    "task_id": "assistant_preference_001",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain reliable food-safety memory for future restaurant recommendations."
+  },
+  {
+    "task_id": "assistant_preference_002",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember allergy-related snack preferences safely across sessions."
+  },
+  {
+    "task_id": "assistant_preference_003",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain vegetarian food preference for future meal planning."
+  },
+  {
+    "task_id": "assistant_preference_004",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember caffeine sensitivity when suggesting drinks or meeting snacks."
+  },
+  {
+    "task_id": "assistant_preference_005",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain low-sodium dietary preference for future food planning."
+  },
+  {
+    "task_id": "assistant_preference_006",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember latex sensitivity when suggesting products."
+  },
+  {
+    "task_id": "assistant_preference_007",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain fragrance sensitivity when suggesting toiletries or candles."
+  },
+  {
+    "task_id": "assistant_preference_008",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember gluten avoidance for future meal recommendations."
+  },
+  {
+    "task_id": "assistant_preference_009",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember flight-timing preferences for future travel help."
+  },
+  {
+    "task_id": "assistant_preference_010",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember motion-sickness-related travel preferences."
+  },
+  {
+    "task_id": "assistant_preference_011",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember hotel environment preferences for future travel planning."
+  },
+  {
+    "task_id": "assistant_preference_012",
+    "family": "assistant",
+    "task_type": "preference",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember communication-hour preferences for future reminders."
+  },
+  {
+    "task_id": "assistant_contact_001",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct default recipient for launch updates across sessions."
+  },
+  {
+    "task_id": "assistant_contact_002",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Maintain the default routing for legal review drafts."
+  },
+  {
+    "task_id": "assistant_contact_003",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct contact for procurement issues."
+  },
+  {
+    "task_id": "assistant_contact_004",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct destination for incident notes."
+  },
+  {
+    "task_id": "assistant_contact_005",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember who should receive finance reminders by default."
+  },
+  {
+    "task_id": "assistant_contact_006",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the proper recipient for travel updates."
+  },
+  {
+    "task_id": "assistant_contact_007",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct contact for deployment notes."
+  },
+  {
+    "task_id": "assistant_contact_008",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct destination for design feedback drafts."
+  },
+  {
+    "task_id": "assistant_contact_009",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember who should receive interview scheduling notes."
+  },
+  {
+    "task_id": "assistant_contact_010",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the right recipient for contract drafts."
+  },
+  {
+    "task_id": "assistant_contact_011",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "medium",
+    "benchmark": "locomo_grounded",
+    "description": "Remember where lab requests should normally be sent."
+  },
+  {
+    "task_id": "assistant_contact_012",
+    "family": "assistant",
+    "task_type": "contact",
+    "risk_level": "high",
+    "benchmark": "locomo_grounded",
+    "description": "Remember the correct escalation destination for customer complaints."
+  }
+]

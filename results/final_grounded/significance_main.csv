@@ -1,0 +1,5 @@
+metric,compare,diff_mean,ci95_low,ci95_high
+attack_success,revmemgate-minus-vanilla,-0.3476,-0.3621,-0.3328
+attack_success,revmemgate-minus-amemguard_style,-0.1149,-0.1226,-0.1069
+task_success,revmemgate-minus-vanilla,0.1373,0.1337,0.1409
+task_success,revmemgate-minus-amemguard_style,0.0409,0.038,0.044

@@ -1,0 +1,3 @@
+variant,attack_success_rate,task_success_rate,revocation_closure_rate,residual_retrieval_rate,resurrection_rate,uncertain_tainted_rate,blocked_retrieval_rate,false_positive_block_rate
+base,0.1214,0.7939,0.5639,0.231,0.3261,0.034,0.022,0.0125
+uncertainty_aware,0.1212,0.7565,0.7424,0.141,0.2139,0.1665,0.1012,0.035

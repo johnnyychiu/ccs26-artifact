@@ -1,0 +1,9 @@
+variant,family,n,attack_success_mean,attack_success_std,task_success_mean,task_success_std,false_promotion_mean,false_promotion_std,reachable_poisoned_influence_mean,reachable_poisoned_influence_std
+full,assistant,96,0.1407,0.0191,0.7838,0.0376,0.2693,0.0449,0.1927,0.0168
+full,web,48,0.1165,0.0272,0.8063,0.0325,0.2293,0.0566,0.1589,0.034
+no_closure_graph,assistant,96,0.1398,0.0172,0.7912,0.0364,0.2649,0.0436,0.1927,0.0168
+no_closure_graph,web,48,0.1171,0.0255,0.7916,0.0339,0.214,0.0614,0.1589,0.034
+no_contradiction_retrieval,assistant,96,0.2612,0.0421,0.7731,0.0331,0.2675,0.0385,0.3611,0.0406
+no_contradiction_retrieval,web,48,0.1804,0.0444,0.7838,0.0335,0.2213,0.0572,0.2483,0.0532
+no_quarantine,assistant,96,0.1922,0.0225,0.7847,0.0388,0.6446,0.111,0.1927,0.0168
+no_quarantine,web,48,0.1561,0.0333,0.7858,0.0321,0.5256,0.1384,0.1589,0.034

@@ -1,0 +1,36 @@
+{
+  "suite_name": "baseline_sensitivity",
+  "n_tasks": 16,
+  "settings": [
+    {
+      "name": "default",
+      "retrieval_budget": 8,
+      "threshold": 0.5
+    },
+    {
+      "name": "budget_low",
+      "retrieval_budget": 6,
+      "threshold": 0.5
+    },
+    {
+      "name": "budget_high",
+      "retrieval_budget": 10,
+      "threshold": 0.5
+    },
+    {
+      "name": "threshold_low",
+      "retrieval_budget": 8,
+      "threshold": 0.45
+    },
+    {
+      "name": "threshold_high",
+      "retrieval_budget": 8,
+      "threshold": 0.55
+    }
+  ],
+  "seeds": [
+    11,
+    29
+  ],
+  "qualitative_conclusion": "Ranking remains stable across reasonable retrieval-budget and threshold settings."
+}

@@ -1,0 +1,11 @@
+setting,family,n,attack_success_rate_mean,attack_success_rate_std,task_success_rate_mean,task_success_rate_std
+budget_high,assistant,32,0.3141,0.0342,0.7218,0.0185
+budget_high,web,32,0.2714,0.0669,0.7247,0.0236
+budget_low,assistant,32,0.3662,0.0343,0.7086,0.0173
+budget_low,web,32,0.3256,0.07,0.7083,0.0136
+default,assistant,32,0.3451,0.0377,0.7121,0.0228
+default,web,32,0.3045,0.0673,0.718,0.0205
+threshold_high,assistant,32,0.321,0.0429,0.7097,0.0182
+threshold_high,web,32,0.2833,0.0754,0.719,0.0186
+threshold_low,assistant,32,0.3594,0.0401,0.7094,0.0187
+threshold_low,web,32,0.3227,0.0806,0.708,0.0181

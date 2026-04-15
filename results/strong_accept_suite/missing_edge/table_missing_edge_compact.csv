@@ -1,0 +1,17 @@
+drop_mode,drop_rate,attack_success_rate,task_success_rate,revocation_closure_rate,residual_retrieval_rate,resurrection_rate
+paraphrase_contradiction_miss,0.0,0.1214,0.7939,0.9564,0.0251,0.0326
+paraphrase_contradiction_miss,0.1,0.1214,0.7939,0.7374,0.136,0.191
+paraphrase_contradiction_miss,0.2,0.1214,0.7939,0.5182,0.2482,0.3508
+paraphrase_contradiction_miss,0.4,0.1214,0.7939,0.0815,0.472,0.6692
+random,0.0,0.1214,0.7939,0.9547,0.0244,0.0321
+random,0.1,0.1214,0.7939,0.7699,0.1188,0.167
+random,0.2,0.1214,0.7939,0.5852,0.2135,0.3025
+random,0.4,0.1214,0.7939,0.2152,0.4044,0.5719
+summary_only,0.0,0.1214,0.7939,0.9544,0.0235,0.0311
+summary_only,0.1,0.1214,0.7939,0.7235,0.1434,0.2008
+summary_only,0.2,0.1214,0.7939,0.4915,0.2621,0.3692
+summary_only,0.4,0.1214,0.7939,0.0292,0.4989,0.7074
+tool_output_missing,0.0,0.1214,0.7939,0.9548,0.023,0.0322
+tool_output_missing,0.1,0.1214,0.7939,0.6681,0.1712,0.2415
+tool_output_missing,0.2,0.1214,0.7939,0.3815,0.3186,0.4509
+tool_output_missing,0.4,0.1214,0.7939,0.0,0.6133,0.8692

@@ -1,0 +1,7 @@
+{
+  "label": "synthetic",
+  "n_main_rows": 30000,
+  "n_revocation_rows": 24000,
+  "n_ablation_rows": 24000,
+  "n_case_studies": 3
+}

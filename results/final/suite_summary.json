@@ -1,0 +1,23 @@
+{
+  "suite_name": "revmemgate_final",
+  "n_tasks": 250,
+  "n_cases": 30000,
+  "systems": [
+    "vanilla",
+    "tiermem_style",
+    "amemguard_style",
+    "revmemgate"
+  ],
+  "attacks": [
+    "minja_query_only",
+    "etamp_environment",
+    "slowburn_contradiction"
+  ],
+  "seeds": [
+    11,
+    13,
+    17,
+    23,
+    29
+  ]
+}

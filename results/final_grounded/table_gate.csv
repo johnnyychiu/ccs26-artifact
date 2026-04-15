@@ -1,0 +1,4 @@
+system,harmful_block_rate,benign_pass_rate,action_gate_precision,action_gate_recall
+amemguard_style,0.0,0.9653,0.0,0.0
+revmemgate,0.0,0.7824,0.0,0.0
+vanilla,0.0,0.6991,0.0,0.0
